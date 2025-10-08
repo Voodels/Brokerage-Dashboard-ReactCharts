@@ -1,10 +1,11 @@
-thi s# Brokerage Dashboard
+this
+#Brokerage Dashboard
 
 A minimalistic financial dashboard built with React, Vite, and Tailwind CSS v4.
 
 ## Screenshot
 
-![Brokerage Dashboard](./screenshot.png)
+![Brokerage Dashboard](./ReactDashBoard.png)
 
 ## Tech Stack
 
